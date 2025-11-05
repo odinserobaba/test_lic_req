@@ -5,35 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="8905fe11-b2e7-4cc4-96e4-ea8d06ec17be" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/test_pr.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/api/license_api.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pages/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pages/dashboard_page.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pages/license_login_page.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pages/license_outside_exec.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pages/license_outside_order.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pages/license_outside_request.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pages/login_page.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/readme.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test/block.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test/test_api.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test/test_block_list.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test/test_license_login_page.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test/test_license_outside_exec.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test/test_license_outside_order.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test/test_license_outside_request.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test/test_results/test_login.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test/test_utils.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/utils/__init_.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/utils/log.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/configs/custom-config.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.ai-review.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/promts/inline.md" beforeDir="false" afterPath="$PROJECT_DIR$/prompts/inline.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/promts/summary.md" beforeDir="false" afterPath="$PROJECT_DIR$/prompts/summary.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -50,6 +25,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "odinserobaba"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/odinserobaba/test_lic_req.git",
+    "accountId": "b139b46a-d15d-49ae-86d0-fc2b48afdefa"
+  }
+}]]></component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 6
 }</component>
@@ -195,12 +182,12 @@
       <method v="2" />
     </configuration>
     <list>
+      <item itemvalue="Python tests.pytest in nuanred" />
       <item itemvalue="Python tests.Python tests for test_api.test_api" />
       <item itemvalue="Python tests.Python tests for test_block_list.test_block_combinations" />
       <item itemvalue="Python tests.Python tests for test_license_outside_exec.test_license_outside_exec" />
       <item itemvalue="Python tests.Python tests for test_license_outside_order.test_license_outside_order" />
       <item itemvalue="Python tests.Python tests for test_license_outside_request.test_license_outside_request" />
-      <item itemvalue="Python tests.pytest in nuanred" />
     </list>
     <recent_temporary>
       <list>
@@ -215,7 +202,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-d9fa9deec7cb-d902c0275401-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-252.23892.515" />
+        <option value="bundled-python-sdk-f69e5c277ee4-cbfc7b97e6b2-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-252.27397.106" />
       </set>
     </attachedChunks>
   </component>

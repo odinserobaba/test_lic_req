@@ -1,0 +1,27 @@
+
+
+llm:
+  provider: OPENAI
+  meta:
+    model: gpt-5-nano
+  http_client:
+    api_url: https://api.aitunnel.ru/v1/
+    api_token: "sk-aitunnel-RZDyU5QsXmhAbXqOIHOhDeReVjP3ZBGm"
+
+prompt:
+  inline_prompt_files: [ ./prompts/inline.md ]
+  context_prompt_files: [ ./prompts/inline.md ]
+  summary_prompt_files: [ ./prompts/summary.md ]
+
+review:
+  dry_run: false
+
+vcs:
+  provider: GITHUB               # Система контроля версий: GITHUB, GITLAB, BITBUCKET
+  pipeline:
+    owner: "odinserobaba"   # Владелец репозитория
+    repo: "test_lic_req"     # Название репозитория
+    pull_number: ${PR_NUMBER}           # Номер Pull Request
+  http_client:
+    api_url: https://api.github.com
+    api_token: ${{ secrets.GITHUB_TOKEN }}         # Токен GitHub (создадим позже)
