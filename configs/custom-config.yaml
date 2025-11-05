@@ -14,7 +14,7 @@ prompt:
   summary_prompt_files: [ ./prompts/summary.md ]
 
 review:
-  dry_run: false
+  dry_run: true
 
 vcs:
   provider: GITHUB               # Система контроля версий: GITHUB, GITLAB, BITBUCKET
