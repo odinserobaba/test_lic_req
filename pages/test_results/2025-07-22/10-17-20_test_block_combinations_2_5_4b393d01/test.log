@@ -1,0 +1,3 @@
+2025-07-22 10:17:20,200 - test_960f5714 - INFO - Starting test with request_type=2, license_type=5
+2025-07-22 10:17:20,978 - test_960f5714 - INFO - Response status: 200
+2025-07-22 10:17:21,108 - test_960f5714 - INFO - Test result saved to ../pages/test_results/2025-07-22/10-17-20_test_block_combinations_2_5_4b393d01/test_result_101721.json

@@ -1,0 +1,3 @@
+2025-07-22 10:18:01,247 - test_edb4fadd - INFO - Starting test with request_type=7, license_type=7
+2025-07-22 10:18:02,247 - test_edb4fadd - INFO - Response status: 200
+2025-07-22 10:18:02,404 - test_edb4fadd - INFO - Test result saved to ../pages/test_results/2025-07-22/10-18-01_test_block_combinations_7_7_4627275d/test_result_101802.json

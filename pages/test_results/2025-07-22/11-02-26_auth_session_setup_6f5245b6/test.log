@@ -1,0 +1,3 @@
+2025-07-22 11:02:26,344 - test_eda3efcf - INFO - [auth_session] Setting up authenticated session
+2025-07-22 11:02:40,903 - test_eda3efcf - INFO - [auth_session] Successfully logged in
+2025-07-22 11:03:02,382 - test_eda3efcf - INFO - [auth_session] Session teardown

@@ -1,0 +1,3 @@
+2025-07-22 14:55:23,179 - test_7a807ba8 - INFO - [auth_session] Setting up authenticated session
+2025-07-22 14:55:37,728 - test_7a807ba8 - INFO - [auth_session] Successfully logged in
+2025-07-22 14:56:30,708 - test_7a807ba8 - INFO - [auth_session] Session teardown

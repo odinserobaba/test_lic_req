@@ -1,0 +1,51 @@
+{
+  "test_case": "test_block_combinations_2_15",
+  "request_type": 2,
+  "license_type": 15,
+  "timestamp": "2025-07-15T09:38:07.554698",
+  "status": "passed",
+  "response_status": 200,
+  "response_data": [
+    {
+      "blockCode": 1,
+      "blockName": "Тип заявления"
+    },
+    {
+      "blockCode": 2,
+      "blockName": "Вид деятельности"
+    },
+    {
+      "blockCode": 3,
+      "blockName": "Информация для подачи заявления"
+    },
+    {
+      "blockCode": 4,
+      "blockName": "Данные организации"
+    },
+    {
+      "blockCode": 5,
+      "blockName": "Срок действия продляемой лицензии"
+    },
+    {
+      "blockCode": 6,
+      "blockName": "Сведения о лицензии"
+    },
+    {
+      "blockCode": 7,
+      "blockName": "Срок, на который запрашивается продление лицензии"
+    },
+    {
+      "blockCode": 20,
+      "blockName": "Сведения об уплате госпошлины"
+    },
+    {
+      "blockCode": 21,
+      "blockName": "Предпросмотр заявления"
+    },
+    {
+      "blockCode": 22,
+      "blockName": "Документы на подписание"
+    }
+  ],
+  "response_time": 0.072708
+}

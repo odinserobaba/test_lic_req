@@ -1,0 +1,25 @@
+2025-07-22 13:49:16,888 - test_2a93cd59 - INFO - [test_license_outside_exec] Starting test with authenticated session
+2025-07-22 13:49:16,888 - test_2a93cd59 - INFO - [LicenseOutsideExec] LicenseOutsideExec dev
+2025-07-22 13:49:17,131 - test_2a93cd59 - INFO - [LicenseOutsideExec] Переход к заявлению
+2025-07-22 13:49:34,719 - test_2a93cd59 - INFO - [LicenseOutsideExec] Акт
+2025-07-22 13:49:34,719 - test_2a93cd59 - DEBUG - [LicenseOutsideOrder] Адреса мест ведения деятельности
+2025-07-22 13:49:41,687 - test_2a93cd59 - DEBUG - [LicenseOutsideOrder] Адрес пустой
+2025-07-22 13:49:42,544 - test_2a93cd59 - DEBUG - [LicenseOutsideOrder] Адрес пустой - Республика Крым 91
+2025-07-22 13:49:44,784 - test_2a93cd59 - DEBUG - [LicenseOutsideOrder] ФИО сотрудника
+2025-07-22 13:49:45,663 - test_2a93cd59 - DEBUG - [LicenseOutsideOrder] ФИО сотрудника - недоступно
+2025-07-22 13:49:45,663 - test_2a93cd59 - DEBUG - [LicenseOutsideOrder] ФИО эксперта
+2025-07-22 13:49:46,848 - test_2a93cd59 - DEBUG - [LicenseOutsideOrder] ФИО эксперта - недоступно
+2025-07-22 13:49:47,581 - test_2a93cd59 - DEBUG - [LicenseOutsideOrder] Задачи настоящей оценки
+2025-07-22 13:49:48,361 - test_2a93cd59 - DEBUG - [LicenseOutsideOrder] Задачи настоящей оценки - недоступно
+2025-07-22 13:49:49,210 - test_2a93cd59 - DEBUG - [LicenseOutsideOrder] Срок проведения оценки
+2025-07-22 13:49:49,836 - test_2a93cd59 - DEBUG - [LicenseOutsideOrder] Срок проведения оценки - недоступно
+2025-07-22 13:49:50,590 - test_2a93cd59 - DEBUG - [LicenseOutsideOrder] Дата начала проведения оценки соответствия
+2025-07-22 13:49:51,355 - test_2a93cd59 - DEBUG - [LicenseOutsideOrder] Дата начала проведения оценки соответствия - недоступно
+2025-07-22 13:49:54,452 - test_2a93cd59 - DEBUG - [LicenseOutsideOrder] Дата конца проведения оценки соответствия
+2025-07-22 13:49:55,269 - test_2a93cd59 - DEBUG - [LicenseOutsideOrder] Дата конца проведения оценки соответствия - недоступно
+2025-07-22 13:49:56,131 - test_2a93cd59 - DEBUG - [LicenseOutsideOrder] Иные нормативные акты
+2025-07-22 13:50:06,864 - test_2a93cd59 - DEBUG - [LicenseOutsideOrder] Иные нормативные акты - недоступно
+2025-07-22 13:50:08,221 - test_2a93cd59 - DEBUG - [LicenseOutsideOrder] Сохранить как черновик доступно
+2025-07-22 13:50:09,841 - test_2a93cd59 - INFO - [LicenseOutsideExec]   Завершен
+2025-07-22 13:50:09,841 - test_2a93cd59 - INFO - [test_license_outside_exec] Test operations completed
+2025-07-22 13:50:09,841 - test_2a93cd59 - INFO - [test_license_outside_exec] Test completed

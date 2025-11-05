@@ -1,0 +1,16 @@
+2025-07-23 09:28:31,648 - test_1f52adfa - INFO - [test_license_outside_request] Starting test with authenticated session
+2025-07-23 09:28:31,648 - test_1f52adfa - INFO - [LicenseOutsideRequest] LicenseOutsideRequest dev
+2025-07-23 09:28:31,648 - test_1f52adfa - INFO - [LicenseOutsideRequest] /screenshots/ создана.
+2025-07-23 09:28:31,853 - test_1f52adfa - INFO - [LicenseOutsideRequest] Переход к заявлению
+2025-07-23 09:28:50,650 - test_1f52adfa - INFO - [LicenseOutsideRequest] Приказ
+2025-07-23 09:28:51,772 - test_1f52adfa - INFO - [LicenseOutsideRequest] Акт
+2025-07-23 09:28:53,424 - test_1f52adfa - INFO - [LicenseOutsideRequest] Задание
+2025-07-23 09:28:54,526 - test_1f52adfa - INFO - [LicenseOutsideRequest] Адреса мест ведения деятельности
+2025-07-23 09:28:54,535 - test_1f52adfa - INFO - [LicenseOutsideRequest] Межрегиональное управление
+2025-07-23 09:28:54,546 - test_1f52adfa - INFO - [LicenseOutsideRequest] Информация, подлежащая отражению в акте оценки
+2025-07-23 09:28:54,555 - test_1f52adfa - INFO - [LicenseOutsideRequest] Срок предоставления до
+2025-07-23 09:28:54,697 - test_1f52adfa - INFO - [LicenseOutsideRequest] Срок предоставления до - установлен
+2025-07-23 09:28:54,708 - test_1f52adfa - INFO - [set_vos] Сохранить как черновик доступно
+2025-07-23 09:28:54,901 - test_1f52adfa - INFO - [LicenseOutsideRequest]   Завершен
+2025-07-23 09:28:54,901 - test_1f52adfa - INFO - [test_license_outside_request] Test operations completed
+2025-07-23 09:28:54,901 - test_1f52adfa - INFO - [test_license_outside_request] Test completed

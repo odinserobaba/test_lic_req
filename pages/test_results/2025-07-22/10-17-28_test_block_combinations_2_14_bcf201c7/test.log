@@ -1,0 +1,3 @@
+2025-07-22 10:17:28,653 - test_22a5ae73 - INFO - Starting test with request_type=2, license_type=14
+2025-07-22 10:17:29,483 - test_22a5ae73 - INFO - Response status: 200
+2025-07-22 10:17:29,647 - test_22a5ae73 - INFO - Test result saved to ../pages/test_results/2025-07-22/10-17-28_test_block_combinations_2_14_bcf201c7/test_result_101729.json

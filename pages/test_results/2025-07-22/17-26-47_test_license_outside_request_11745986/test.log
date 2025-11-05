@@ -1,0 +1,31 @@
+2025-07-22 17:26:47,879 - test_b86bf23a - INFO - [test_license_outside_request] Starting test with authenticated session
+2025-07-22 17:26:47,879 - test_b86bf23a - INFO - [LicenseOutsideRequest] LicenseOutsideRequest dev
+2025-07-22 17:26:48,350 - test_b86bf23a - INFO - [LicenseOutsideRequest] Переход к заявлению
+2025-07-22 17:27:11,364 - test_b86bf23a - INFO - [LicenseOutsideRequest] Приказ
+2025-07-22 17:27:12,124 - test_b86bf23a - INFO - [LicenseOutsideRequest] Акт
+2025-07-22 17:27:12,675 - test_b86bf23a - INFO - [LicenseOutsideRequest] Задание
+2025-07-22 17:27:12,684 - test_b86bf23a - INFO - [LicenseOutsideRequest] Адреса мест ведения деятельности
+2025-07-22 17:27:13,240 - test_b86bf23a - INFO - [LicenseOutsideRequest] Межрегиональное управление
+2025-07-22 17:27:13,269 - test_b86bf23a - INFO - [LicenseOutsideRequest] Информация, подлежащая отражению в акте оценки
+2025-07-22 17:27:13,288 - test_b86bf23a - INFO - [LicenseOutsideRequest] Срок предоставления до
+2025-07-22 17:27:43,318 - test_b86bf23a - INFO - [LicenseOutsideRequest]   Завершен
+2025-07-22 17:27:43,319 - test_b86bf23a - ERROR - [test_license_outside_request] Error: Locator.fill: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_role("textbox", name="Срок предоставления до")
+    - locator resolved to <input disabled matinput="" type="date" required="" id="sendMaxDate" min="2016-01-01" max="2039-12-31" aria-invalid="false" aria-required="true" _ngcontent-bjp-c383="" formcontrolname="sendMaxDate" class="mat-input-element mat-form-field-autofill-control ng-tns-c58-104 ng-untouched ng-pristine cdk-text-field-autofill-monitored"/>
+    - fill("2025-06-05")
+  - attempting fill action
+    2 × waiting for element to be visible, enabled and editable
+      - element is not enabled
+    - retrying fill action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and editable
+      - element is not enabled
+    - retrying fill action
+      - waiting 100ms
+    59 × waiting for element to be visible, enabled and editable
+       - element is not enabled
+     - retrying fill action
+       - waiting 500ms
+
+2025-07-22 17:27:43,319 - test_b86bf23a - INFO - [test_license_outside_request] Test completed

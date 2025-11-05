@@ -1,0 +1,35 @@
+{
+  "test_case": "test_block_combinations_4_16",
+  "request_type": 4,
+  "license_type": 16,
+  "timestamp": "2025-07-15T09:38:27.981056",
+  "status": "passed",
+  "response_status": 200,
+  "response_data": [
+    {
+      "blockCode": 1,
+      "blockName": "Тип заявления"
+    },
+    {
+      "blockCode": 3,
+      "blockName": "Информация для подачи заявления"
+    },
+    {
+      "blockCode": 4,
+      "blockName": "Данные организации"
+    },
+    {
+      "blockCode": 6,
+      "blockName": "Сведения о лицензии"
+    },
+    {
+      "blockCode": 21,
+      "blockName": "Предпросмотр заявления"
+    },
+    {
+      "blockCode": 22,
+      "blockName": "Документы на подписание"
+    }
+  ],
+  "response_time": 0.076821
+}

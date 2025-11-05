@@ -1,0 +1,3 @@
+2025-07-22 10:17:24,119 - test_22e49ebc - INFO - Starting test with request_type=2, license_type=9
+2025-07-22 10:17:24,852 - test_22e49ebc - INFO - Response status: 200
+2025-07-22 10:17:24,984 - test_22e49ebc - INFO - Test result saved to ../pages/test_results/2025-07-22/10-17-24_test_block_combinations_2_9_bd4f1431/test_result_101724.json

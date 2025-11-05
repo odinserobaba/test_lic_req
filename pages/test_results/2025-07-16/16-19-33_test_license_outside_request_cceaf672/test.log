@@ -1,0 +1,29 @@
+2025-07-16 16:19:33,346 - test_6115cb3a - INFO - [test_license_outside_request] Starting test with authenticated session
+2025-07-16 16:19:49,248 - test_6115cb3a - ERROR - [test_license_outside_request] Error: Locator.click: Timeout 5000ms exceeded.
+Call log:
+  - waiting for get_by_text("месте нахождения крестьянского ").first
+    - locator resolved to <div role="tooltip" id="cdk-describedby-message-17">сведения о месте нахождения крестьянского (фермер…</div>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    5 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 500ms
+    - waiting for element to be visible, enabled and stable
+    - element is not stable
+  3 × retrying click action
+      - waiting 500ms
+      - waiting for element to be visible, enabled and stable
+      - element is not visible
+  - retrying click action
+    - waiting 500ms
+    - waiting for element to be visible, enabled and stable
+
+2025-07-16 16:19:49,248 - test_6115cb3a - INFO - [test_license_outside_request] Test completed

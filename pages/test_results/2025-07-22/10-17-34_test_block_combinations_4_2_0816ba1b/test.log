@@ -1,0 +1,3 @@
+2025-07-22 10:17:34,820 - test_eb7644de - INFO - Starting test with request_type=4, license_type=2
+2025-07-22 10:17:35,875 - test_eb7644de - INFO - Response status: 200
+2025-07-22 10:17:36,016 - test_eb7644de - INFO - Test result saved to ../pages/test_results/2025-07-22/10-17-34_test_block_combinations_4_2_0816ba1b/test_result_101736.json

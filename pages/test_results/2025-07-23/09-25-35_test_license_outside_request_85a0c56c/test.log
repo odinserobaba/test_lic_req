@@ -1,0 +1,22 @@
+2025-07-23 09:25:35,229 - test_ff0702d1 - INFO - [test_license_outside_request] Starting test with authenticated session
+2025-07-23 09:25:35,229 - test_ff0702d1 - INFO - [LicenseOutsideRequest] LicenseOutsideRequest dev
+2025-07-23 09:25:35,229 - test_ff0702d1 - INFO - [LicenseOutsideRequest] /screenshots/ создана.
+2025-07-23 09:25:35,465 - test_ff0702d1 - INFO - [LicenseOutsideRequest] Переход к заявлению
+2025-07-23 09:25:54,208 - test_ff0702d1 - INFO - [LicenseOutsideRequest] Приказ
+2025-07-23 09:25:54,692 - test_ff0702d1 - INFO - [LicenseOutsideRequest] Акт
+2025-07-23 09:25:55,724 - test_ff0702d1 - INFO - [LicenseOutsideRequest] Задание
+2025-07-23 09:25:57,610 - test_ff0702d1 - INFO - [LicenseOutsideRequest] Адреса мест ведения деятельности
+2025-07-23 09:25:57,627 - test_ff0702d1 - INFO - [LicenseOutsideRequest] Адрес пустой
+2025-07-23 09:25:57,688 - test_ff0702d1 - INFO - [LicenseOutsideRequest] Адрес пустой - Республика Крым 91
+2025-07-23 09:25:58,092 - test_ff0702d1 - INFO - [LicenseOutsideRequest] Межрегиональное управление
+2025-07-23 09:25:58,101 - test_ff0702d1 - INFO - [LicenseOutsideRequest] Устанавливаем Межрегиональное управление
+2025-07-23 09:25:58,164 - test_ff0702d1 - INFO - [LicenseOutsideRequest] Устанавливаем МРУ по ЦФО
+2025-07-23 09:25:58,457 - test_ff0702d1 - INFO - [LicenseOutsideRequest] Информация, подлежащая отражению в акте оценки
+2025-07-23 09:25:58,466 - test_ff0702d1 - INFO - [LicenseOutsideRequest] Устанавливаем Информация, подлежащая отражению в акте оценки
+2025-07-23 09:25:58,540 - test_ff0702d1 - INFO - [LicenseOutsideRequest] Устанавливаем сведения о месте нахождения крестьянского (фермерского хозяйства);
+2025-07-23 09:25:58,859 - test_ff0702d1 - INFO - [LicenseOutsideRequest] Срок предоставления до
+2025-07-23 09:25:58,884 - test_ff0702d1 - INFO - [LicenseOutsideRequest] Срок предоставления до - установлен
+2025-07-23 09:25:58,898 - test_ff0702d1 - INFO - [set_vos] Сохранить как черновик доступно
+2025-07-23 09:25:58,958 - test_ff0702d1 - INFO - [LicenseOutsideRequest]   Завершен
+2025-07-23 09:25:58,958 - test_ff0702d1 - ERROR - [test_license_outside_request] Error: TestArtifactsManager.save_screenshot() missing 1 required positional argument: 'page'
+2025-07-23 09:25:58,958 - test_ff0702d1 - INFO - [test_license_outside_request] Test completed

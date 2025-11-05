@@ -1,0 +1,3 @@
+2025-07-22 10:17:50,782 - test_87cf9e3f - INFO - Starting test with request_type=4, license_type=15
+2025-07-22 10:17:51,801 - test_87cf9e3f - INFO - Response status: 200
+2025-07-22 10:17:51,943 - test_87cf9e3f - INFO - Test result saved to ../pages/test_results/2025-07-22/10-17-50_test_block_combinations_4_15_092fa449/test_result_101751.json

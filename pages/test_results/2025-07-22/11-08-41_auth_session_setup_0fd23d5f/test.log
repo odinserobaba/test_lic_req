@@ -1,0 +1,3 @@
+2025-07-22 11:08:41,385 - test_f1db2452 - INFO - [auth_session] Setting up authenticated session
+2025-07-22 11:08:53,821 - test_f1db2452 - INFO - [auth_session] Successfully logged in
+2025-07-22 11:09:08,496 - test_f1db2452 - INFO - [auth_session] Session teardown

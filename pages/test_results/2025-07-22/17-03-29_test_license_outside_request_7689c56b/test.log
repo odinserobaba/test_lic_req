@@ -1,0 +1,10 @@
+2025-07-22 17:03:29,374 - test_a940d614 - INFO - [test_license_outside_request] Starting test with authenticated session
+2025-07-22 17:03:29,374 - test_a940d614 - INFO - [LicenseOutsideRequest] LicenseOutsideRequest dev
+2025-07-22 17:03:29,692 - test_a940d614 - INFO - [LicenseOutsideRequest] Переход к заявлению
+2025-07-22 17:03:56,307 - test_a940d614 - INFO - [LicenseOutsideRequest] Приказ
+2025-07-22 17:03:56,734 - test_a940d614 - INFO - [LicenseOutsideRequest] Акт
+2025-07-22 17:03:57,160 - test_a940d614 - INFO - [LicenseOutsideRequest] Задание
+2025-07-22 17:03:57,165 - test_a940d614 - INFO - [LicenseOutsideRequest] Адреса мест ведения деятельности
+2025-07-22 17:03:57,207 - test_a940d614 - INFO - [LicenseOutsideRequest]   Завершен
+2025-07-22 17:03:57,207 - test_a940d614 - ERROR - [test_license_outside_request] Error: expected str, bytes or os.PathLike object, not list
+2025-07-22 17:03:57,207 - test_a940d614 - INFO - [test_license_outside_request] Test completed

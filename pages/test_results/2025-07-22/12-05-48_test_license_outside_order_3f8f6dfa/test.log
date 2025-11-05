@@ -1,0 +1,16 @@
+2025-07-22 12:05:48,470 - test_757132c1 - INFO - [test_license_outside_order] Starting test with authenticated session
+2025-07-22 12:05:48,471 - test_757132c1 - INFO - [LicenseOutsideOrder] LicenseOutsideOrder dev
+2025-07-22 12:05:48,683 - test_757132c1 - DEBUG - [LicenseOutsideOrder] Переход к заявлению
+2025-07-22 12:06:04,720 - test_757132c1 - DEBUG - [LicenseOutsideOrder] Приказ
+2025-07-22 12:06:10,849 - test_757132c1 - DEBUG - [LicenseOutsideOrder] Адреса мест ведения деятельности
+2025-07-22 12:06:18,890 - test_757132c1 - DEBUG - [LicenseOutsideOrder] Адрес пустой
+2025-07-22 12:06:21,441 - test_757132c1 - DEBUG - [LicenseOutsideOrder] Адрес пустой - Республика Крым 91
+2025-07-22 12:06:24,710 - test_757132c1 - DEBUG - [LicenseOutsideOrder]  БАХЧИСАРАЙСКИЙ
+2025-07-22 12:06:31,069 - test_757132c1 - DEBUG - [LicenseOutsideOrder]  ФИО сотрудника
+2025-07-22 12:06:33,019 - test_757132c1 - DEBUG - [LicenseOutsideOrder]  ФИО эксперта
+2025-07-22 12:06:34,758 - test_757132c1 - DEBUG - [LicenseOutsideOrder]  Задачи настоящей оценки
+2025-07-22 12:06:36,259 - test_757132c1 - DEBUG - [LicenseOutsideOrder]  Срок проведения оценки
+2025-07-22 12:06:40,308 - test_757132c1 - DEBUG - [LicenseOutsideOrder] Сохранить как черновик доступно
+2025-07-22 12:06:40,922 - test_757132c1 - DEBUG - [LicenseOutsideOrder]   Завершен
+2025-07-22 12:06:40,922 - test_757132c1 - INFO - [test_license_outside_order] Test operations completed
+2025-07-22 12:06:40,922 - test_757132c1 - INFO - [test_license_outside_order] Test completed

@@ -1,0 +1,3 @@
+2025-07-22 10:17:14,958 - test_32418fcd - INFO - Starting test with request_type=2, license_type=1
+2025-07-22 10:17:17,299 - test_32418fcd - INFO - Response status: 200
+2025-07-22 10:17:17,436 - test_32418fcd - INFO - Test result saved to ../pages/test_results/2025-07-22/10-17-14_test_block_combinations_2_1_f0f3acea/test_result_101717.json

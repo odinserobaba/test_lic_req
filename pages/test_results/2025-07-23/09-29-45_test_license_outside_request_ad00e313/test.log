@@ -1,0 +1,15 @@
+2025-07-23 09:29:45,181 - test_10d2d583 - INFO - [test_license_outside_request] Starting test with authenticated session
+2025-07-23 09:29:45,181 - test_10d2d583 - INFO - [LicenseOutsideRequest] LicenseOutsideRequest dev
+2025-07-23 09:29:45,182 - test_10d2d583 - INFO - [LicenseOutsideRequest] /screenshots/ создана.
+2025-07-23 09:29:45,394 - test_10d2d583 - INFO - [LicenseOutsideRequest] Переход к заявлению
+2025-07-23 09:30:04,010 - test_10d2d583 - INFO - [LicenseOutsideRequest] Приказ
+2025-07-23 09:30:05,040 - test_10d2d583 - INFO - [LicenseOutsideRequest] Акт
+2025-07-23 09:30:06,566 - test_10d2d583 - INFO - [LicenseOutsideRequest] Задание
+2025-07-23 09:30:07,467 - test_10d2d583 - INFO - [LicenseOutsideRequest] Адреса мест ведения деятельности
+2025-07-23 09:30:07,475 - test_10d2d583 - INFO - [LicenseOutsideRequest] Межрегиональное управление
+2025-07-23 09:30:07,487 - test_10d2d583 - INFO - [LicenseOutsideRequest] Информация, подлежащая отражению в акте оценки
+2025-07-23 09:30:35,521 - test_10d2d583 - INFO - [LicenseOutsideRequest] Срок предоставления до
+2025-07-23 09:30:35,681 - test_10d2d583 - INFO - [LicenseOutsideRequest] Срок предоставления до - установлен
+2025-07-23 09:30:35,695 - test_10d2d583 - INFO - [set_vos] Сохранить как черновик доступно
+2025-07-23 09:30:50,144 - test_10d2d583 - INFO - [LicenseOutsideRequest]   Завершен
+2025-07-23 09:30:50,145 - test_10d2d583 - INFO - [test_license_outside_request] Test completed

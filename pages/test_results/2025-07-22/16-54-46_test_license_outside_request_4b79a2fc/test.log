@@ -1,0 +1,10 @@
+2025-07-22 16:54:46,439 - test_b1fde0cb - INFO - [test_license_outside_request] Starting test with authenticated session
+2025-07-22 16:54:46,439 - test_b1fde0cb - INFO - [LicenseOutsideRequest] LicenseOutsideRequest dev
+2025-07-22 16:54:46,886 - test_b1fde0cb - INFO - [LicenseOutsideRequest] Переход к заявлению
+2025-07-22 16:55:14,219 - test_b1fde0cb - INFO - [LicenseOutsideRequest] Приказ
+2025-07-22 16:55:14,505 - test_b1fde0cb - INFO - [LicenseOutsideRequest] Акт
+2025-07-22 16:55:15,285 - test_b1fde0cb - INFO - [LicenseOutsideRequest] Задание
+2025-07-22 16:55:15,298 - test_b1fde0cb - INFO - [LicenseOutsideRequest] Адреса мест ведения деятельности
+2025-07-22 16:55:15,343 - test_b1fde0cb - INFO - [LicenseOutsideRequest]   Завершен
+2025-07-22 16:55:15,343 - test_b1fde0cb - ERROR - [test_license_outside_request] Error: can only concatenate list (not "str") to list
+2025-07-22 16:55:15,343 - test_b1fde0cb - INFO - [test_license_outside_request] Test completed

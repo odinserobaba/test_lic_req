@@ -1,0 +1,3 @@
+2025-07-23 09:28:20,355 - test_af739a31 - INFO - [auth_session] Setting up authenticated session
+2025-07-23 09:28:31,643 - test_af739a31 - INFO - [auth_session] Successfully logged in
+2025-07-23 09:28:54,903 - test_af739a31 - INFO - [auth_session] Session teardown

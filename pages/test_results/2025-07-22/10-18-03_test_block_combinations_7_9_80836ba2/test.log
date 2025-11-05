@@ -1,0 +1,3 @@
+2025-07-22 10:18:03,827 - test_95f328c1 - INFO - Starting test with request_type=7, license_type=9
+2025-07-22 10:18:04,983 - test_95f328c1 - INFO - Response status: 200
+2025-07-22 10:18:05,165 - test_95f328c1 - INFO - Test result saved to ../pages/test_results/2025-07-22/10-18-03_test_block_combinations_7_9_80836ba2/test_result_101805.json

@@ -1,0 +1,3 @@
+2025-07-22 10:18:10,780 - test_426378df - INFO - Starting test with request_type=7, license_type=15
+2025-07-22 10:18:11,673 - test_426378df - INFO - Response status: 200
+2025-07-22 10:18:11,829 - test_426378df - INFO - Test result saved to ../pages/test_results/2025-07-22/10-18-10_test_block_combinations_7_15_93fb60f4/test_result_101811.json

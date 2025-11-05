@@ -1,0 +1,3 @@
+2025-07-23 10:29:38,176 - test_4dce9b64 - INFO - [test_api] Starting test with authenticated session
+2025-07-23 10:29:38,176 - test_4dce9b64 - ERROR - [test_api] Error: Playwright not initialized. Use context manager.
+2025-07-23 10:29:38,176 - test_4dce9b64 - INFO - [test_api] Test completed

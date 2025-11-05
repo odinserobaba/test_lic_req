@@ -1,0 +1,3 @@
+2025-07-22 10:17:45,899 - test_e99121c7 - INFO - Starting test with request_type=4, license_type=11
+2025-07-22 10:17:46,766 - test_e99121c7 - INFO - Response status: 200
+2025-07-22 10:17:46,897 - test_e99121c7 - INFO - Test result saved to ../pages/test_results/2025-07-22/10-17-45_test_block_combinations_4_11_4079fa90/test_result_101746.json

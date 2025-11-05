@@ -1,0 +1,25 @@
+2025-07-22 13:47:09,513 - test_ccadddfa - INFO - [test_license_outside_exec] Starting test with authenticated session
+2025-07-22 13:47:09,513 - test_ccadddfa - INFO - [LicenseOutsideExec] LicenseOutsideExec dev
+2025-07-22 13:47:09,698 - test_ccadddfa - INFO - [LicenseOutsideExec] Переход к заявлению
+2025-07-22 13:47:26,190 - test_ccadddfa - INFO - [LicenseOutsideExec] Акт
+2025-07-22 13:47:26,192 - test_ccadddfa - DEBUG - [LicenseOutsideOrder] Адреса мест ведения деятельности
+2025-07-22 13:47:26,238 - test_ccadddfa - DEBUG - [LicenseOutsideOrder] Адрес пустой
+2025-07-22 13:47:27,222 - test_ccadddfa - DEBUG - [LicenseOutsideOrder] Адрес пустой - Республика Крым 91
+2025-07-22 13:47:27,545 - test_ccadddfa - DEBUG - [LicenseOutsideOrder] ФИО сотрудника
+2025-07-22 13:47:27,559 - test_ccadddfa - DEBUG - [LicenseOutsideOrder] ФИО сотрудника - недоступно
+2025-07-22 13:47:27,559 - test_ccadddfa - DEBUG - [LicenseOutsideOrder] ФИО эксперта
+2025-07-22 13:47:27,570 - test_ccadddfa - DEBUG - [LicenseOutsideOrder] ФИО эксперта - недоступно
+2025-07-22 13:47:27,573 - test_ccadddfa - DEBUG - [LicenseOutsideOrder] Задачи настоящей оценки
+2025-07-22 13:47:27,585 - test_ccadddfa - DEBUG - [LicenseOutsideOrder] Задачи настоящей оценки - недоступно
+2025-07-22 13:47:27,589 - test_ccadddfa - DEBUG - [LicenseOutsideOrder] Срок проведения оценки
+2025-07-22 13:47:27,596 - test_ccadddfa - DEBUG - [LicenseOutsideOrder] Срок проведения оценки - недоступно
+2025-07-22 13:47:27,598 - test_ccadddfa - DEBUG - [LicenseOutsideOrder] Дата начала проведения оценки соответствия
+2025-07-22 13:47:27,606 - test_ccadddfa - DEBUG - [LicenseOutsideOrder] Дата начала проведения оценки соответствия - недоступно
+2025-07-22 13:47:27,610 - test_ccadddfa - DEBUG - [LicenseOutsideOrder] Дата конца проведения оценки соответствия
+2025-07-22 13:47:27,620 - test_ccadddfa - DEBUG - [LicenseOutsideOrder] Дата конца проведения оценки соответствия - недоступно
+2025-07-22 13:47:27,622 - test_ccadddfa - DEBUG - [LicenseOutsideOrder] Иные нормативные акты
+2025-07-22 13:47:27,630 - test_ccadddfa - DEBUG - [LicenseOutsideOrder] Иные нормативные акты - недоступно
+2025-07-22 13:47:27,643 - test_ccadddfa - DEBUG - [LicenseOutsideOrder] Сохранить как черновик доступно
+2025-07-22 13:47:27,710 - test_ccadddfa - INFO - [LicenseOutsideExec]   Завершен
+2025-07-22 13:47:27,711 - test_ccadddfa - INFO - [test_license_outside_exec] Test operations completed
+2025-07-22 13:47:27,711 - test_ccadddfa - INFO - [test_license_outside_exec] Test completed

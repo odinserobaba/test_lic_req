@@ -1,0 +1,3 @@
+2025-07-22 13:39:42,837 - test_f09a186e - INFO - [auth_session] Setting up authenticated session
+2025-07-22 13:40:07,381 - test_f09a186e - INFO - [auth_session] Successfully logged in
+2025-07-22 13:40:52,231 - test_f09a186e - INFO - [auth_session] Session teardown

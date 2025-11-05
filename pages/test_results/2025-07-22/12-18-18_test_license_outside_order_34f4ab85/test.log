@@ -1,0 +1,25 @@
+2025-07-22 12:18:18,278 - test_10e23f60 - INFO - [test_license_outside_order] Starting test with authenticated session
+2025-07-22 12:18:18,278 - test_10e23f60 - INFO - [LicenseOutsideOrder] LicenseOutsideOrder dev
+2025-07-22 12:18:18,520 - test_10e23f60 - DEBUG - [LicenseOutsideOrder] Переход к заявлению
+2025-07-22 12:18:36,273 - test_10e23f60 - DEBUG - [LicenseOutsideOrder] Приказ
+2025-07-22 12:18:41,269 - test_10e23f60 - DEBUG - [LicenseOutsideOrder] Адреса мест ведения деятельности
+2025-07-22 12:18:45,318 - test_10e23f60 - DEBUG - [LicenseOutsideOrder] Адрес пустой
+2025-07-22 12:18:45,926 - test_10e23f60 - DEBUG - [LicenseOutsideOrder] Адрес пустой - Республика Крым 91
+2025-07-22 12:18:47,611 - test_10e23f60 - DEBUG - [LicenseOutsideOrder]  ФИО сотрудника
+2025-07-22 12:18:48,960 - test_10e23f60 - DEBUG - [LicenseOutsideOrder]  ФИО сотрудника - установлено
+2025-07-22 12:18:49,464 - test_10e23f60 - DEBUG - [LicenseOutsideOrder]  ФИО эксперта
+2025-07-22 12:18:50,683 - test_10e23f60 - DEBUG - [LicenseOutsideOrder]  ФИО эксперта - установлено
+2025-07-22 12:18:50,963 - test_10e23f60 - DEBUG - [LicenseOutsideOrder]  Задачи настоящей оценки
+2025-07-22 12:18:52,025 - test_10e23f60 - DEBUG - [LicenseOutsideOrder]  Задачи настоящей оценки - установлено
+2025-07-22 12:18:52,314 - test_10e23f60 - DEBUG - [LicenseOutsideOrder]  Срок проведения оценки
+2025-07-22 12:18:52,983 - test_10e23f60 - DEBUG - [LicenseOutsideOrder]  Срок проведения оценки - установлено
+2025-07-22 12:18:53,199 - test_10e23f60 - DEBUG - [LicenseOutsideOrder]  Дата начала проведения оценки соответствия
+2025-07-22 12:18:53,687 - test_10e23f60 - DEBUG - [LicenseOutsideOrder]  Дата начала проведения оценки соответствия - установлено
+2025-07-22 12:18:53,926 - test_10e23f60 - DEBUG - [LicenseOutsideOrder]  Дата конца проведения оценки соответствия
+2025-07-22 12:18:54,412 - test_10e23f60 - DEBUG - [LicenseOutsideOrder]  Дата конца проведения оценки соответствия - установлено
+2025-07-22 12:18:54,721 - test_10e23f60 - DEBUG - [LicenseOutsideOrder]  Иные нормативные акты
+2025-07-22 12:18:55,632 - test_10e23f60 - DEBUG - [LicenseOutsideOrder]  Иные нормативные акты - установлено
+2025-07-22 12:18:56,709 - test_10e23f60 - DEBUG - [LicenseOutsideOrder] Сохранить как черновик доступно
+2025-07-22 12:18:57,318 - test_10e23f60 - DEBUG - [LicenseOutsideOrder]   Завершен
+2025-07-22 12:18:57,319 - test_10e23f60 - INFO - [test_license_outside_order] Test operations completed
+2025-07-22 12:18:57,319 - test_10e23f60 - INFO - [test_license_outside_order] Test completed

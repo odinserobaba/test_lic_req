@@ -1,0 +1,21 @@
+2025-07-22 13:44:43,936 - test_c10a46a7 - INFO - [test_license_outside_request] Starting test with authenticated session
+2025-07-22 13:44:43,936 - test_c10a46a7 - INFO - [LicenseOutsideRequest] LicenseOutsideRequest dev
+2025-07-22 13:44:44,132 - test_c10a46a7 - INFO - [LicenseOutsideRequest] Переход к заявлению
+2025-07-22 13:45:00,879 - test_c10a46a7 - INFO - [LicenseOutsideRequest] Приказ
+2025-07-22 13:45:01,331 - test_c10a46a7 - INFO - [LicenseOutsideRequest] Акт
+2025-07-22 13:45:02,803 - test_c10a46a7 - INFO - [LicenseOutsideRequest] Задание
+2025-07-22 13:45:04,749 - test_c10a46a7 - INFO - [LicenseOutsideRequest] Адреса мест ведения деятельности
+2025-07-22 13:45:04,766 - test_c10a46a7 - INFO - [LicenseOutsideRequest] Адрес пустой
+2025-07-22 13:45:04,819 - test_c10a46a7 - INFO - [LicenseOutsideRequest] Адрес пустой - Республика Крым 91
+2025-07-22 13:45:05,104 - test_c10a46a7 - INFO - [LicenseOutsideRequest] Межрегиональное управление
+2025-07-22 13:45:05,112 - test_c10a46a7 - INFO - [LicenseOutsideRequest] Устанавливаем Межрегиональное управление
+2025-07-22 13:45:05,185 - test_c10a46a7 - INFO - [LicenseOutsideRequest] Устанавливаем МРУ по ЦФО
+2025-07-22 13:45:05,468 - test_c10a46a7 - INFO - [LicenseOutsideRequest] Информация, подлежащая отражению в акте оценки
+2025-07-22 13:45:05,478 - test_c10a46a7 - INFO - [LicenseOutsideRequest] Устанавливаем Информация, подлежащая отражению в акте оценки
+2025-07-22 13:45:05,550 - test_c10a46a7 - INFO - [LicenseOutsideRequest] Устанавливаем сведения о месте нахождения крестьянского (фермерского хозяйства);
+2025-07-22 13:45:05,847 - test_c10a46a7 - INFO - [LicenseOutsideRequest] Срок предоставления до
+2025-07-22 13:45:05,880 - test_c10a46a7 - INFO - [LicenseOutsideRequest] Срок предоставления до - установлен
+2025-07-22 13:45:05,892 - test_c10a46a7 - INFO - [set_vos] Сохранить как черновик доступно
+2025-07-22 13:45:05,969 - test_c10a46a7 - INFO - [LicenseOutsideRequest]   Завершен
+2025-07-22 13:45:05,969 - test_c10a46a7 - INFO - [test_license_outside_request] Test operations completed
+2025-07-22 13:45:05,969 - test_c10a46a7 - INFO - [test_license_outside_request] Test completed

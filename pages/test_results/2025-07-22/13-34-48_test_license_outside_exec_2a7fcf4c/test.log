@@ -1,0 +1,9 @@
+2025-07-22 13:34:48,207 - test_8dc64295 - INFO - [test_license_outside_exec] Starting test with authenticated session
+2025-07-22 13:34:48,207 - test_8dc64295 - INFO - [LicenseOutsideExec] LicenseOutsideExec dev
+2025-07-22 13:34:48,445 - test_8dc64295 - INFO - [LicenseOutsideExec] Переход к заявлению
+2025-07-22 13:35:18,449 - test_8dc64295 - INFO - [LicenseOutsideExec]   Завершен
+2025-07-22 13:35:18,450 - test_8dc64295 - ERROR - [test_license_outside_exec] Error: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_text("Акт", exact=True)
+
+2025-07-22 13:35:18,451 - test_8dc64295 - INFO - [test_license_outside_exec] Test completed

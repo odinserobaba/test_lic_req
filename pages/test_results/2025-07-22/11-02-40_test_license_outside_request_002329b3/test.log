@@ -1,0 +1,15 @@
+2025-07-22 11:02:40,907 - test_36256657 - INFO - [test_license_outside_request] Starting test with authenticated session
+2025-07-22 11:02:40,907 - test_36256657 - INFO - [LicenseOutsideRequest] LicenseOutsideRequest dev
+2025-07-22 11:02:41,102 - test_36256657 - INFO - [LicenseOutsideRequest] Переход к заявлению
+2025-07-22 11:02:58,439 - test_36256657 - INFO - [LicenseOutsideRequest] Приказ
+2025-07-22 11:02:58,772 - test_36256657 - INFO - [LicenseOutsideRequest] Акт
+2025-07-22 11:02:59,740 - test_36256657 - INFO - [LicenseOutsideRequest] Задание
+2025-07-22 11:03:02,246 - test_36256657 - INFO - [LicenseOutsideRequest] Адреса мест ведения деятельности
+2025-07-22 11:03:02,262 - test_36256657 - INFO - [LicenseOutsideRequest] Межрегиональное управление
+2025-07-22 11:03:02,275 - test_36256657 - INFO - [LicenseOutsideRequest] Информация, подлежащая отражению в акте оценки
+2025-07-22 11:03:02,285 - test_36256657 - INFO - [LicenseOutsideRequest] Срок предоставления до
+2025-07-22 11:03:02,307 - test_36256657 - INFO - [LicenseOutsideRequest] Срок предоставления до - установлен
+2025-07-22 11:03:02,320 - test_36256657 - INFO - [set_vos] Сохранить как черновик доступно
+2025-07-22 11:03:02,380 - test_36256657 - INFO - [LicenseOutsideRequest]   Завершен
+2025-07-22 11:03:02,380 - test_36256657 - INFO - [test_license_outside_request] Test operations completed
+2025-07-22 11:03:02,380 - test_36256657 - INFO - [test_license_outside_request] Test completed

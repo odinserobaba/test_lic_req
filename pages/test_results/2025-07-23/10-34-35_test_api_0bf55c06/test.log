@@ -1,0 +1,9 @@
+2025-07-23 10:34:35,385 - test_da0810ab - INFO - [test_api] Starting test 
+2025-07-23 10:34:35,967 - test_da0810ab - ERROR - [test_api] Error: APIRequestContext.get: unable to verify the first certificate
+Call log:
+  - → GET https://lk-test.egais.ru/api-lc-license/api-lc-license/tools/token?role=developer
+    - user-agent: Playwright/1.53.1 (x64; ubuntu 24.04) python/3.12
+    - accept: */*
+    - accept-encoding: gzip,deflate,br
+
+2025-07-23 10:34:35,968 - test_da0810ab - INFO - [test_api] Test completed

@@ -1,0 +1,15 @@
+2025-07-22 11:08:53,825 - test_3b2b03ea - INFO - [test_license_outside_order] Starting test with authenticated session
+2025-07-22 11:08:53,825 - test_3b2b03ea - INFO - [LicenseOutsideOrder] LicenseOutsideOrder dev
+2025-07-22 11:08:54,075 - test_3b2b03ea - DEBUG - [LicenseOutsideOrder] Переход к заявлению
+2025-07-22 11:09:06,173 - test_3b2b03ea - DEBUG - [LicenseOutsideOrder] Приказ
+2025-07-22 11:09:06,541 - test_3b2b03ea - DEBUG - [LicenseOutsideOrder] Акт
+2025-07-22 11:09:07,517 - test_3b2b03ea - DEBUG - [LicenseOutsideOrder] Задание
+2025-07-22 11:09:08,374 - test_3b2b03ea - DEBUG - [LicenseOutsideOrder] Адреса мест ведения деятельности
+2025-07-22 11:09:08,388 - test_3b2b03ea - DEBUG - [LicenseOutsideOrder] Межрегиональное управление
+2025-07-22 11:09:08,400 - test_3b2b03ea - DEBUG - [LicenseOutsideOrder] Информация, подлежащая отражению в акте оценки
+2025-07-22 11:09:08,411 - test_3b2b03ea - DEBUG - [LicenseOutsideOrder] Срок предоставления до
+2025-07-22 11:09:08,427 - test_3b2b03ea - DEBUG - [LicenseOutsideOrder] Срок предоставления до - установлен
+2025-07-22 11:09:08,437 - test_3b2b03ea - DEBUG - [set_vos] Сохранить как черновик доступно
+2025-07-22 11:09:08,494 - test_3b2b03ea - DEBUG - [LicenseOutsideOrder]   Завершен
+2025-07-22 11:09:08,494 - test_3b2b03ea - INFO - [test_license_outside_order] Test operations completed
+2025-07-22 11:09:08,495 - test_3b2b03ea - INFO - [test_license_outside_order] Test completed

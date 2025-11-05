@@ -1,0 +1,3 @@
+2025-07-22 10:17:21,111 - test_c577ae54 - INFO - Starting test with request_type=2, license_type=6
+2025-07-22 10:17:22,026 - test_c577ae54 - INFO - Response status: 200
+2025-07-22 10:17:22,158 - test_c577ae54 - INFO - Test result saved to ../pages/test_results/2025-07-22/10-17-21_test_block_combinations_2_6_e8765875/test_result_101722.json

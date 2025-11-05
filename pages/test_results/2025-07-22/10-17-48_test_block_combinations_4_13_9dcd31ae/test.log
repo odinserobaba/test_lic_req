@@ -1,0 +1,3 @@
+2025-07-22 10:17:48,028 - test_2fc41409 - INFO - Starting test with request_type=4, license_type=13
+2025-07-22 10:17:49,547 - test_2fc41409 - INFO - Response status: 200
+2025-07-22 10:17:49,692 - test_2fc41409 - INFO - Test result saved to ../pages/test_results/2025-07-22/10-17-48_test_block_combinations_4_13_9dcd31ae/test_result_101749.json

@@ -1,0 +1,3 @@
+2025-07-23 09:25:13,689 - test_1f1a360c - INFO - [auth_session] Setting up authenticated session
+2025-07-23 09:25:35,222 - test_1f1a360c - INFO - [auth_session] Successfully logged in
+2025-07-23 09:25:58,990 - test_1f1a360c - INFO - [auth_session] Session teardown

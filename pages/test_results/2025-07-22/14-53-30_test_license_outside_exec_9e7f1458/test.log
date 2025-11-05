@@ -1,0 +1,7 @@
+2025-07-22 14:53:30,925 - test_71a2a5f3 - INFO - [test_license_outside_exec] Starting test with authenticated session
+2025-07-22 14:53:30,925 - test_71a2a5f3 - INFO - [LicenseOutsideExec] LicenseOutsideExec dev
+2025-07-22 14:53:31,134 - test_71a2a5f3 - INFO - [LicenseOutsideExec] Переход к заявлению
+2025-07-22 14:53:55,496 - test_71a2a5f3 - INFO - [LicenseOutsideExec] Акт
+2025-07-22 14:53:55,496 - test_71a2a5f3 - DEBUG - [LicenseOutsideOrder] Адреса мест ведения деятельности
+2025-07-22 14:54:06,927 - test_71a2a5f3 - INFO - [LicenseOutsideExec]   Завершен
+2025-07-22 14:54:06,927 - test_71a2a5f3 - INFO - [test_license_outside_exec] Test completed

@@ -1,0 +1,32 @@
+2025-07-22 16:56:39,090 - test_f9eec30e - INFO - [test_license_outside_request] Starting test with authenticated session
+2025-07-22 16:56:39,090 - test_f9eec30e - INFO - [LicenseOutsideRequest] LicenseOutsideRequest dev
+2025-07-22 16:56:39,577 - test_f9eec30e - INFO - [LicenseOutsideRequest] Переход к заявлению
+2025-07-22 16:57:05,309 - test_f9eec30e - INFO - [LicenseOutsideRequest] Приказ
+2025-07-22 16:57:05,816 - test_f9eec30e - INFO - [LicenseOutsideRequest] Акт
+2025-07-22 16:57:06,288 - test_f9eec30e - INFO - [LicenseOutsideRequest] Задание
+2025-07-22 16:57:06,294 - test_f9eec30e - INFO - [LicenseOutsideRequest] Адреса мест ведения деятельности
+2025-07-22 16:57:06,329 - test_f9eec30e - INFO - [LicenseOutsideRequest] Межрегиональное управление ['/home/nuanred/PycharmProjects/test_pr/pages/test_results/2025-07-22/16-56-39_test_license_outside_request_82706810/test.log']
+2025-07-22 16:57:06,344 - test_f9eec30e - INFO - [LicenseOutsideRequest] Межрегиональное управление
+2025-07-22 16:57:06,354 - test_f9eec30e - INFO - [LicenseOutsideRequest] Информация, подлежащая отражению в акте оценки
+2025-07-22 16:57:06,362 - test_f9eec30e - INFO - [LicenseOutsideRequest] Срок предоставления до
+2025-07-22 16:57:36,427 - test_f9eec30e - INFO - [LicenseOutsideRequest]   Завершен
+2025-07-22 16:57:36,428 - test_f9eec30e - ERROR - [test_license_outside_request] Error: Locator.fill: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_role("textbox", name="Срок предоставления до")
+    - locator resolved to <input disabled matinput="" type="date" required="" id="sendMaxDate" min="2016-01-01" max="2039-12-31" aria-invalid="false" aria-required="true" _ngcontent-vmf-c383="" formcontrolname="sendMaxDate" class="mat-input-element mat-form-field-autofill-control ng-tns-c58-104 ng-untouched ng-pristine cdk-text-field-autofill-monitored"/>
+    - fill("2025-06-05")
+  - attempting fill action
+    2 × waiting for element to be visible, enabled and editable
+      - element is not enabled
+    - retrying fill action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and editable
+      - element is not enabled
+    - retrying fill action
+      - waiting 100ms
+    59 × waiting for element to be visible, enabled and editable
+       - element is not enabled
+     - retrying fill action
+       - waiting 500ms
+
+2025-07-22 16:57:36,428 - test_f9eec30e - INFO - [test_license_outside_request] Test completed

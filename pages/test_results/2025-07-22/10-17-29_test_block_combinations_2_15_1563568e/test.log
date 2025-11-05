@@ -1,0 +1,3 @@
+2025-07-22 10:17:29,650 - test_ca486b65 - INFO - Starting test with request_type=2, license_type=15
+2025-07-22 10:17:30,489 - test_ca486b65 - INFO - Response status: 200
+2025-07-22 10:17:30,633 - test_ca486b65 - INFO - Test result saved to ../pages/test_results/2025-07-22/10-17-29_test_block_combinations_2_15_1563568e/test_result_101730.json

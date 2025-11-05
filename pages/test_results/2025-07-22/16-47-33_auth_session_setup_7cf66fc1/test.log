@@ -1,0 +1,5 @@
+2025-07-22 16:47:33,358 - test_8823fe32 - INFO - [auth_session] Setting up authenticated session
+2025-07-22 16:47:36,962 - test_8823fe32 - ERROR - [auth_session] Error during setup: Page.goto: net::ERR_ABORTED; maybe frame was detached?
+Call log:
+  - navigating to "https://lk-test.egais.ru/dev", waiting until "load"
+

@@ -1,0 +1,10 @@
+2025-07-22 16:52:44,668 - test_c7af6dc5 - INFO - [test_license_outside_request] Starting test with authenticated session
+2025-07-22 16:52:44,668 - test_c7af6dc5 - INFO - [LicenseOutsideRequest] LicenseOutsideRequest dev
+2025-07-22 16:52:44,912 - test_c7af6dc5 - INFO - [LicenseOutsideRequest] Переход к заявлению
+2025-07-22 16:53:10,525 - test_c7af6dc5 - INFO - [LicenseOutsideRequest] Приказ
+2025-07-22 16:53:11,039 - test_c7af6dc5 - INFO - [LicenseOutsideRequest] Акт
+2025-07-22 16:53:11,552 - test_c7af6dc5 - INFO - [LicenseOutsideRequest] Задание
+2025-07-22 16:53:19,329 - test_c7af6dc5 - INFO - [LicenseOutsideRequest] Адреса мест ведения деятельности
+2025-07-22 16:53:19,353 - test_c7af6dc5 - INFO - [LicenseOutsideRequest]   Завершен
+2025-07-22 16:53:19,353 - test_c7af6dc5 - ERROR - [test_license_outside_request] Error: unsupported operand type(s) for +: 'Logger' and 'str'
+2025-07-22 16:53:19,353 - test_c7af6dc5 - INFO - [test_license_outside_request] Test completed

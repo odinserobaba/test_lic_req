@@ -1,0 +1,70 @@
+{
+  "test_case": "test_block_combinations_7_1",
+  "request_type": 7,
+  "license_type": 1,
+  "timestamp": "2025-07-22T10:17:53.956475",
+  "status": "passed",
+  "response_status": 200,
+  "response_data": [
+    {
+      "blockCode": 1,
+      "blockName": "Тип заявления"
+    },
+    {
+      "blockCode": 2,
+      "blockName": "Вид деятельности"
+    },
+    {
+      "blockCode": 3,
+      "blockName": "Информация для подачи заявления"
+    },
+    {
+      "blockCode": 4,
+      "blockName": "Данные организации"
+    },
+    {
+      "blockCode": 8,
+      "blockName": "Сведения о месте осуществления деятельности"
+    },
+    {
+      "blockCode": 9,
+      "blockName": "Сведения о лаборатории"
+    },
+    {
+      "blockCode": 14,
+      "blockName": "Срок лицензии"
+    },
+    {
+      "blockCode": 15,
+      "blockName": "Сведения о бенефициарных владельцах"
+    },
+    {
+      "blockCode": 16,
+      "blockName": "Сведения о лицах, входящих в одну группу с заявителем"
+    },
+    {
+      "blockCode": 17,
+      "blockName": "Сведения об аффилированных лицах"
+    },
+    {
+      "blockCode": 18,
+      "blockName": "Сведения о лицах, имеющих преобладающие участие в уставном капитале"
+    },
+    {
+      "blockCode": 19,
+      "blockName": "Подтверждающие документы"
+    },
+    {
+      "blockCode": 20,
+      "blockName": "Сведения об уплате госпошлины"
+    },
+    {
+      "blockCode": 21,
+      "blockName": "Предпросмотр заявления"
+    },
+    {
+      "blockCode": 22,
+      "blockName": "Документы на подписание"
+    }
+  ]
+}

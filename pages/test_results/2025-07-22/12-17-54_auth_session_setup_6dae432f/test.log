@@ -1,0 +1,3 @@
+2025-07-22 12:17:54,237 - test_b9b65389 - INFO - [auth_session] Setting up authenticated session
+2025-07-22 12:18:18,270 - test_b9b65389 - INFO - [auth_session] Successfully logged in
+2025-07-22 12:18:57,321 - test_b9b65389 - INFO - [auth_session] Session teardown

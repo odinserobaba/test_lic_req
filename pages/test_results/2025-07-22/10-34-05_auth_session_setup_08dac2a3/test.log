@@ -1,0 +1,3 @@
+2025-07-22 10:34:05,741 - test_4c338108 - INFO - [auth_session] Setting up authenticated session
+2025-07-22 10:34:23,971 - test_4c338108 - INFO - [auth_session] Successfully logged in
+2025-07-22 10:34:47,412 - test_4c338108 - INFO - [auth_session] Session teardown

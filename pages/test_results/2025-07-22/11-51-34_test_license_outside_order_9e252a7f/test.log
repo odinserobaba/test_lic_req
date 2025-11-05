@@ -1,0 +1,14 @@
+2025-07-22 11:51:34,320 - test_290997f2 - INFO - [test_license_outside_order] Starting test with authenticated session
+2025-07-22 11:51:34,321 - test_290997f2 - INFO - [LicenseOutsideOrder] LicenseOutsideOrder dev
+2025-07-22 11:51:34,523 - test_290997f2 - DEBUG - [LicenseOutsideOrder] Переход к заявлению
+2025-07-22 11:51:51,278 - test_290997f2 - DEBUG - [LicenseOutsideOrder] Приказ
+2025-07-22 11:53:42,945 - test_290997f2 - DEBUG - [LicenseOutsideOrder] Адреса мест ведения деятельности
+2025-07-22 11:53:42,976 - test_290997f2 - DEBUG - [LicenseOutsideOrder] Межрегиональное управление
+2025-07-22 11:53:43,934 - test_290997f2 - DEBUG - [LicenseOutsideOrder] Информация, подлежащая отражению в акте оценки
+2025-07-22 11:53:44,594 - test_290997f2 - DEBUG - [LicenseOutsideOrder] Срок предоставления до
+2025-07-22 11:54:14,602 - test_290997f2 - DEBUG - [LicenseOutsideOrder]   Завершен
+2025-07-22 11:54:14,602 - test_290997f2 - ERROR - [test_license_outside_order] Error: Locator.fill: Timeout 30000ms exceeded.
+Call log:
+  - waiting for get_by_role("textbox", name="Срок предоставления до")
+
+2025-07-22 11:54:14,602 - test_290997f2 - INFO - [test_license_outside_order] Test completed

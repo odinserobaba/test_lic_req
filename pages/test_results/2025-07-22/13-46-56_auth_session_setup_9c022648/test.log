@@ -1,0 +1,3 @@
+2025-07-22 13:46:56,717 - test_dab20f61 - INFO - [auth_session] Setting up authenticated session
+2025-07-22 13:47:09,509 - test_dab20f61 - INFO - [auth_session] Successfully logged in
+2025-07-22 13:47:27,712 - test_dab20f61 - INFO - [auth_session] Session teardown

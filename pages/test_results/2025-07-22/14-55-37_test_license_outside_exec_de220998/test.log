@@ -1,0 +1,22 @@
+2025-07-22 14:55:37,733 - test_0796eca5 - INFO - [test_license_outside_exec] Starting test with authenticated session
+2025-07-22 14:55:37,733 - test_0796eca5 - INFO - [LicenseOutsideExec] LicenseOutsideExec dev
+2025-07-22 14:55:37,938 - test_0796eca5 - INFO - [LicenseOutsideExec] Переход к заявлению
+2025-07-22 14:56:04,121 - test_0796eca5 - INFO - [LicenseOutsideExec] Акт
+2025-07-22 14:56:04,121 - test_0796eca5 - DEBUG - [LicenseOutsideOrder] Адреса мест ведения деятельности
+2025-07-22 14:56:23,521 - test_0796eca5 - DEBUG - [LicenseOutsideOrder] ФИО сотрудника
+2025-07-22 14:56:24,010 - test_0796eca5 - DEBUG - [LicenseOutsideOrder] ФИО сотрудника - недоступно
+2025-07-22 14:56:24,010 - test_0796eca5 - DEBUG - [LicenseOutsideOrder] ФИО эксперта
+2025-07-22 14:56:24,652 - test_0796eca5 - DEBUG - [LicenseOutsideOrder] ФИО эксперта - недоступно
+2025-07-22 14:56:25,095 - test_0796eca5 - DEBUG - [LicenseOutsideOrder] Задачи настоящей оценки
+2025-07-22 14:56:25,561 - test_0796eca5 - DEBUG - [LicenseOutsideOrder] Задачи настоящей оценки - недоступно
+2025-07-22 14:56:26,077 - test_0796eca5 - DEBUG - [LicenseOutsideOrder] Срок проведения оценки
+2025-07-22 14:56:26,376 - test_0796eca5 - DEBUG - [LicenseOutsideOrder] Срок проведения оценки - недоступно
+2025-07-22 14:56:26,611 - test_0796eca5 - DEBUG - [LicenseOutsideOrder] Дата начала проведения оценки соответствия
+2025-07-22 14:56:26,865 - test_0796eca5 - DEBUG - [LicenseOutsideOrder] Дата начала проведения оценки соответствия - недоступно
+2025-07-22 14:56:27,066 - test_0796eca5 - DEBUG - [LicenseOutsideOrder] Дата конца проведения оценки соответствия
+2025-07-22 14:56:27,283 - test_0796eca5 - DEBUG - [LicenseOutsideOrder] Дата конца проведения оценки соответствия - недоступно
+2025-07-22 14:56:27,494 - test_0796eca5 - DEBUG - [LicenseOutsideOrder] Иные нормативные акты
+2025-07-22 14:56:27,675 - test_0796eca5 - DEBUG - [LicenseOutsideOrder] Иные нормативные акты - недоступно
+2025-07-22 14:56:28,059 - test_0796eca5 - DEBUG - [LicenseOutsideOrder] Сохранить как черновик доступно
+2025-07-22 14:56:30,284 - test_0796eca5 - INFO - [LicenseOutsideExec]   Завершен
+2025-07-22 14:56:30,284 - test_0796eca5 - INFO - [test_license_outside_exec] Test completed

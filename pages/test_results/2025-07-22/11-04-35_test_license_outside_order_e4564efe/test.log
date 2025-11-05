@@ -1,0 +1,15 @@
+2025-07-22 11:04:35,567 - test_b021ad2b - INFO - [test_license_outside_order] Starting test with authenticated session
+2025-07-22 11:04:35,567 - test_b021ad2b - INFO - [LicenseOutsideRequest] LicenseOutsideRequest dev
+2025-07-22 11:04:35,761 - test_b021ad2b - INFO - [LicenseOutsideRequest] Переход к заявлению
+2025-07-22 11:04:47,749 - test_b021ad2b - INFO - [LicenseOutsideRequest] Приказ
+2025-07-22 11:04:48,230 - test_b021ad2b - INFO - [LicenseOutsideRequest] Акт
+2025-07-22 11:04:49,782 - test_b021ad2b - INFO - [LicenseOutsideRequest] Задание
+2025-07-22 11:04:50,853 - test_b021ad2b - INFO - [LicenseOutsideRequest] Адреса мест ведения деятельности
+2025-07-22 11:04:50,867 - test_b021ad2b - INFO - [LicenseOutsideRequest] Межрегиональное управление
+2025-07-22 11:04:50,877 - test_b021ad2b - INFO - [LicenseOutsideRequest] Информация, подлежащая отражению в акте оценки
+2025-07-22 11:04:50,885 - test_b021ad2b - INFO - [LicenseOutsideRequest] Срок предоставления до
+2025-07-22 11:04:50,903 - test_b021ad2b - INFO - [LicenseOutsideRequest] Срок предоставления до - установлен
+2025-07-22 11:04:50,918 - test_b021ad2b - INFO - [set_vos] Сохранить как черновик доступно
+2025-07-22 11:04:50,977 - test_b021ad2b - INFO - [LicenseOutsideRequest]   Завершен
+2025-07-22 11:04:50,978 - test_b021ad2b - INFO - [test_license_outside_order] Test operations completed
+2025-07-22 11:04:50,978 - test_b021ad2b - INFO - [test_license_outside_order] Test completed

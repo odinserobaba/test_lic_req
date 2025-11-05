@@ -1,0 +1,3 @@
+2025-07-16 16:14:32,755 - test_c9acef63 - INFO - [auth_session] Setting up authenticated session
+2025-07-16 16:14:43,809 - test_c9acef63 - INFO - [auth_session] Successfully logged in
+2025-07-16 16:14:43,870 - test_c9acef63 - INFO - [auth_session] Session teardown

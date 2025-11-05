@@ -1,0 +1,3 @@
+2025-07-22 14:53:11,934 - test_009e93c5 - INFO - [auth_session] Setting up authenticated session
+2025-07-22 14:53:30,918 - test_009e93c5 - INFO - [auth_session] Successfully logged in
+2025-07-22 14:54:07,396 - test_009e93c5 - INFO - [auth_session] Session teardown

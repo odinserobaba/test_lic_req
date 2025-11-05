@@ -1,0 +1,13 @@
+2025-07-22 13:40:07,387 - test_40376451 - INFO - [test_license_outside_exec] Starting test with authenticated session
+2025-07-22 13:40:07,388 - test_40376451 - INFO - [LicenseOutsideExec] LicenseOutsideExec dev
+2025-07-22 13:40:07,610 - test_40376451 - INFO - [LicenseOutsideExec] Переход к заявлению
+2025-07-22 13:40:23,425 - test_40376451 - INFO - [LicenseOutsideExec] Акт
+2025-07-22 13:40:23,425 - test_40376451 - DEBUG - [LicenseOutsideOrder] Адреса мест ведения деятельности
+2025-07-22 13:40:30,161 - test_40376451 - DEBUG - [LicenseOutsideOrder] Адрес пустой
+2025-07-22 13:40:31,269 - test_40376451 - DEBUG - [LicenseOutsideOrder] Адрес пустой - Республика Крым 91
+2025-07-22 13:40:51,977 - test_40376451 - INFO - [LicenseOutsideExec]   Завершен
+2025-07-22 13:40:51,978 - test_40376451 - ERROR - [test_license_outside_exec] Error: Locator.click: Target page, context or browser has been closed
+Call log:
+  - waiting for get_by_role("option", name="Республика Крым 91")
+
+2025-07-22 13:40:51,978 - test_40376451 - INFO - [test_license_outside_exec] Test completed
